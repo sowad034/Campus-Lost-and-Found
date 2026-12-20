@@ -63,13 +63,6 @@ CampusLostFound/
 5. Open `src/main/Main.java`.
 6. Right-click and select **Run As → Java Application**.
 
-## 📸 Application Preview
-
-_Add your application dashboard screenshot here._
-
-## ⚠️ Note
-
-This project currently uses in-memory storage through Java ArrayList. Therefore, records are available only while the application is running and are not permanently stored.
 
 ## 🎯 Project Objectives
 
@@ -78,12 +71,6 @@ This project currently uses in-memory storage through Java ArrayList. Therefore,
 - Implement CRUD operations using Java.
 - Design a desktop application using Java Swing.
 - Improve understanding of software development and GUI design.
-
-## 👨‍💻 Author
-
-**Your Name**
-
-GitHub: [Your GitHub Profile](https://github.com/YOUR-USERNAME)
 
 ---
 
